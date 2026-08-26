@@ -114,6 +114,14 @@ app.get('/home', (req, res) => {
     res.sendFile(__dirname + '/index.html')
 })
 
+app.get('/signup', (req, res) => {
+    res.sendFile(__dirname + '/signup.html')
+})
+
+app.get('/signin', (req, res) => {
+    res.sendFile(__dirname + '/signin.html')
+})
+
 app.get('/api/movies', (req, res) => {
     res.json(movieNames)
 })
